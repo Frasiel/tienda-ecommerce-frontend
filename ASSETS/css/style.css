@@ -1,0 +1,117 @@
+/* 1. Definición de la paleta de colores como variables CSS */
+:root {
+  --gray94: #f0f0f0;
+  --black-pure: #000000;
+  --black-14: #141414;
+  --black-28: #282828;
+  --green-lizard: #a0f03c;
+  --rich-black: #000014;
+}
+
+/* 2. Estilos Generales (Tema Oscuro) */
+body {
+  background-color: var(--rich-black);
+  color: var(--gray94);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--gray94);
+}
+
+
+.navbar {
+  background-color: var(--black-28) !important;
+  border-bottom: 1px solid var(--black-14);
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: var(--gray94) !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--gray94) !important;
+  border-bottom: 2px solid var(--green-lizard);
+}
+
+
+.carousel-item {
+  height: 60vh; 
+  background-color: var(--black-pure);
+}
+
+
+.carousel-item img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+  margin: auto;
+}
+
+
+.card {
+  background-color: var(--black-14);
+  border: 1px solid var(--black-28);
+  color: var(--gray94);
+}
+
+.card-title {
+  color: var(--gray94);
+}
+
+.card-text {
+  color: var(--gray94);
+  opacity: 0.8;
+}
+
+
+.btn-primary {
+  background-color: var(--gray94);
+  border-color: var(--gray94);
+  color: var(--rich-black);
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background-color: var(--green-lizard);
+  border-color: var(--green-lizard);
+  color: var(--rich-black);
+}
+
+.btn-success {
+  background-color: var(--gray94);
+  border-color: var(--gray94);
+  color: var(--rich-black);
+  font-weight: bold;
+}
+
+.btn-success:hover {
+  background-color: var(--green-lizard);
+  border-color: var(--green-lizard);
+  color: var(--rich-black);
+}
+
+
+.text-muted {
+  color: var(--gray94) !important;
+  opacity: 0.6;
+}
+
+.footer {
+  background-color: var(--black-14);
+  color: var(--gray94);
+  padding: 2rem 0;
+  margin-top: 4rem;
+  border-top: 1px solid var(--black-28);
+}
+
+.footer .social-icon {
+  color: var(--gray94);
+  transition: color 0.3s;
+}
+
+.footer .social-icon:hover {
+  color: var(--green-lizard);
+}
